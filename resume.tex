@@ -1,0 +1,138 @@
+% Resume in LaTeX
+% Author: Cody Wall
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usepackage{graphicx}
+\renewcommand\familydefault{\sfdefault}
+\usepackage{enumitem}
+\usepackage{hyperref}
+
+% Define custom colors
+\definecolor{sidebarcolor}{RGB}{52, 73, 85}
+\definecolor{mainblue}{RGB}{52, 73, 85}
+\definecolor{lighttext}{RGB}{245, 245, 245}
+
+% Page geometry
+\geometry{
+    left=1cm,
+    right=1cm,
+    top=1cm,
+    bottom=1cm
+}
+
+% Custom commands
+\newcommand{\sectiontitle}[1]{
+    \vspace{0.5cm}
+    {\Large\textbf{#1}}
+    \vspace{0.3cm}
+}
+
+\newcommand{\checkitem}[1]{
+    \item[$\bullet$] #1
+}
+
+% Begin document
+\begin{document}
+
+% Remove page numbers
+\pagenumbering{gobble}
+
+% Create the sidebar
+\begin{tikzpicture}[remember picture,overlay]
+\fill[sidebarcolor] (current page.north west) rectangle ([xshift=6cm]current page.south west);
+\end{tikzpicture}
+
+% Header with name and title
+\begin{tikzpicture}[remember picture,overlay]
+\node[anchor=north west,xshift=7cm,yshift=-1cm] at (current page.north west) {
+    \begin{minipage}{14cm}
+    {\Huge\textbf{CODY WALL}}\\[0.2cm]
+    {\Large Software Engineer}\\[0.2cm]
+    \textit{"I love building fast, scalable, reliable software"}
+    \end{minipage}
+};
+\end{tikzpicture}
+
+% Sidebar content
+\begin{minipage}[t]{5cm}
+\color{lighttext}
+
+% Photo placeholder
+\vspace{1cm}
+\begin{center}
+% Add your photo here with:
+\includegraphics[width=3cm]{profile.jpg}
+\end{center}
+
+\sectiontitle{CONTACT}
+$\bullet$ 394 W. 400 N\\
+Payson, UT 84651\\[0.2cm]
+$\bullet$ cmwall5997@gmail.com\\[0.2cm]
+$\bullet$ (435) 849-5997\\[0.2cm]
+$\bullet$ linkedin.com/in/cody-wall\\
+$\bullet$ github.com/CodyMW
+
+\sectiontitle{HOBBIES}
+\begin{itemize}[leftmargin=*]
+\item Gaming
+\item Graphic Design
+\item Rock Climbing
+\item AI
+\end{itemize}
+
+\sectiontitle{ACHIEVEMENTS}
+\begin{itemize}[leftmargin=*]
+\item AWS Certified Developer – Associate
+\item Certified Scrum Master (CSM)
+\item Open-Source Contributor
+\item Coding Competition Ranked
+\end{itemize}
+
+\sectiontitle{EDUCATION}
+Computer Science Degree (USU) in progress
+
+\end{minipage}
+\hspace{1cm}
+% Main content
+\begin{minipage}[t]{14cm}
+\vspace{3cm} % Adjust to align with content after header
+
+\sectiontitle{PERSONAL PROFILE}
+Results-driven software engineer with 8+ years of experience specializing in full-stack development, cloud architecture, and API design. Expertise in React Native, Python, and AWS cloud services. Strong track record of delivering scalable solutions and optimizing development processes.
+
+\sectiontitle{WORK EXPERIENCE}
+\textbf{Chief Engineer, Noggn LLC} \hfill Jun 2024 - Mar 2025
+\begin{itemize}[leftmargin=*]
+\checkitem{Built a React Native app for task management}
+\checkitem{Developed a Python API for backend operations}
+\checkitem{Designed AWS architecture for scalability}
+\checkitem{Led best practices in code structure and deployment}
+\checkitem{Created technical documentation for team capability and onboarding}
+\end{itemize}
+
+\textbf{Software Engineer, Previous Company} \hfill Jan 2019 - Oct 2023
+\begin{itemize}[leftmargin=*]
+\checkitem{Built scalable web applications using JavaScript frameworks}
+\checkitem{Developed RESTful APIs for seamless data flow}
+\checkitem{Implemented CI/CD pipelines and DevOps solutions}
+\checkitem{Optimized UX and system performance in collaboration with product teams}
+\end{itemize}
+
+\sectiontitle{SKILLS}
+\textbf{Languages \& Frameworks:} Python, JavaScript, TypeScript, React Native, Node.js, Node.js\\
+\textbf{Cloud \& DevOps:} AWS (Lambda, S3, EC2, RDS), Docker, Kubernetes, CI/CD pipelines\\
+\textbf{Databases:} PostgreSQL, MySQL, MongoDB, Firebase\\
+\textbf{Version Control:} Git, GitHub, GitLab\\
+\textbf{Other:} Agile methodologies, API development
+
+\sectiontitle{REFERENCES}
+Reference letters with contact info available
+
+\end{minipage}
+
+\end{document} 

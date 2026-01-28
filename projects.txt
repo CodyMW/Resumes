@@ -1,0 +1,23 @@
+collatz: 
+	Python
+	collatz conjecture is a mathematical paper I have been writing. His conjecture has very simple rules that I was able to write a program to test. But nobody has ever been able to completely prove that it is true.
+
+DNA
+	C++
+	I have started working on a project that can create 3D models using DNA as inspiration. Basically it gives me the ability to have unique models without a lot of overhead data.
+
+Language
+	Java/android
+	I am working on an android app that will help people study languages. My hope is to be able to teach them the words to songs and then when they listen to those songs they will understand what it is saying and be able to remember what they learned by hearing it used.
+
+Mealworms
+	Python
+	I have been raising mealworms for chickens. I wrote a simple program that helps me keep track of the data I need for them. It has no GUI or anything just a simple text program. This works similar to an SQL database.
+
+Molecules
+	C++
+	This one uses quantum structures to simulate real molecules. It uses probability to simulate large numbers of different molecules and their interactions with each other.
+
+Stocks_AI
+	Python
+	AI that can read stock journals. Recommend stocks based on research from multiple sources. Attempt to predict stock rates based on past rates, social media and overall stock market changes.

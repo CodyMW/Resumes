@@ -1,0 +1,13 @@
+Dear Hiring Manager,
+
+I am writing with great interest in the Engineering Manager position at Discord. I am excited about the opportunity to contribute to Discord's mission of creating space for people to build genuine relationships online.
+
+In my previous role, I enhanced advanced authentication software, resolving complex user problems and consistently meeting targets. I used my technical expertise to conduct code reviews, debugging codes, and writing unit tests in Python. This aligns well with your need for someone who is technically sound and can deliver extraordinary results. 
+
+Furthermore, my experience with Java API integration and improving efficiency by automating file management using C++ would be beneficial in driving revenue growth at Discord. Having worked closely with cross-functional teams on strategic planning and business development also positions me as an ideal candidate for this role.
+
+I look forward to the possibility of contributing my skills and experiences towards helping Discord continue delivering exceptional services to its users.
+
+
+Sincerely,
+Cody Wall
